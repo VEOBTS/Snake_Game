@@ -7,4 +7,3 @@ This project demonstrates basic game mechanics, DOM manipulation, and canvas dra
 This project has no backend; it runs entirely in the browser.
 
 
-s
